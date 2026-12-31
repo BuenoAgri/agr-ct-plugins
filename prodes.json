@@ -1,0 +1,16 @@
+{
+  "prodes-amazon-nb": [
+    {
+      "url": "https://terrabrasilis.dpi.inpe.br/download/dataset/amz-prodes/vector/yearly_deforestation_nf_biome_amazonia_v20261119.zip",
+      "camada": "yearly_deforestation_nf_biome_amazonia_v20261119",
+      "desde": 2019,
+      "modalidades": ["credito_rural"]
+    },
+    {
+      "url": "https://terrabrasilis.dpi.inpe.br/download/dataset/amz-prodes/vector/prodes_biome_amazonia_2026_pri_v20261016.zip",
+      "camada": "yearly_deforestation_2026_pri_biome_amazonia_v20261015",
+      "desde": 2026,
+      "modalidades": ["credito_rural", "eudr"]
+    }
+  ]
+}
